@@ -92,7 +92,7 @@
   </div>
 
   <script>
-    const WA_NUMBER = "6281234567890";
+    const WA_NUMBER = "6281290377749";
 
     const products = [
       { id: 1, name: "ST Madu Murni - Botol 420ml", desc: "Kemasan favorit keluarga, segel rapat & higienis.", price: 85000, icon: "🍯", bestSeller: true, qty: 0 },
